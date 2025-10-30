@@ -1,0 +1,25 @@
+{
+  "name": "Password Generator",
+  "description": "Generate your Password",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup" :"passgen.html"
+  },
+  "icons":{
+    "32": "images/passgenIcon.png",
+    "64": "images/passgenIcon.png",
+    "128": "images/passgenIcon.png"
+  },
+  "background":{
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "permissions":[
+    "scripting"
+  ],
+  "host_permissions":[
+    "http://*/*",
+    "https://*/*"
+  ]
+}

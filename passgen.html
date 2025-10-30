@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="styles/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Generate Password</h1>
+    <div class="root">
+        <div class="child">
+            <div><input class="numberInput" id="passwordLenght" type="number" value="16"></div>
+            <div><label class="label" for="passwordLenght">Lenght</div>
+        </div>    
+        <div class="child">
+            <div><input class="input" id="numbersId" type="checkbox" ></div>
+            <div><label class="label" for="numbersId">0123456789</label></div>
+        </div>
+        <div class="child">
+            <div><input class="input" id="specialCharId" type="checkbox" ></div>
+            <div><label class="label" for="specialCharId">!"§$%&/()_+=?.,<></label></div>
+        </div>
+        <div>
+            <button id="genPwd">Generate Password</button>
+        </div>
+        <div class="child">
+            <div class="pwdGen">
+                <div><textarea class="generatedPassword" id="generatedPassword"></textarea></div>
+                <div><label id="clipboardText" class="clipboard" for="generatedPassword"></label></div>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/generatePassword.js"></script>
+    
+</body>
+</html>
